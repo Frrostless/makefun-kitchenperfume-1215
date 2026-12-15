@@ -5,12 +5,13 @@ from pathlib import Path
 
 # The entry: public notes only, every ingredient weighed in grams.
 ENTRY = (
-    "Beginner version, inspired by La Vie Est Belle's public notes, 20 g batch: perfumer's alcohol 16.0 g; "
-    "blackcurrant 0.4 g, pear 0.4 g; iris 0.8 g, jasmine 0.6 g, orange blossom 0.4 g; "
-    "praline 0.8 g, vanilla 0.4 g, patchouli 0.12 g, tonka bean 0.08 g. "
-    "Put a small glass bottle on a 0.01 g scale, tare between ingredients, add the alcohol last and shake 30 seconds. "
-    "Leave 14 days in a dark cupboard, shaking every few days, then pour through a coffee filter into a spray bottle. "
-    "Patch test inside the elbow for 24 hours first, and stop if redness or itching appears; keep away from eyes and flames."
+    "Fresh fruity version, inspired by La Vie Est Belle's public notes, 30 g batch: perfumer's alcohol 24.2 g; "
+    "blackcurrant 0.9 g, pear 0.9 g; iris 0.9 g, jasmine 0.7 g, orange blossom 0.7 g; "
+    "praline 0.9 g, vanilla 0.5 g, patchouli 0.15 g, tonka bean 0.15 g. "
+    "Weigh base and heart oils first, add the top notes, then pour in the alcohol slowly while swirling; seal the bottle. "
+    "Macerate 10 to 14 days in a dark place, shaking daily the first week, then strain through a coffee filter "
+    "into a spray bottle. Patch test one drop on the inner forearm, wait 24 hours, and skip it entirely "
+    "if irritation shows; keep away from eyes and flames."
 )
 
 assert 1 <= len(ENTRY) <= 800, len(ENTRY)
